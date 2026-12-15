@@ -117,7 +117,7 @@
     }
   }
 
-  @media (width >= 48rem) {
+  @media (min-width: 48rem) {
     :root {
       --page-gutter: 3rem;
     }
@@ -260,7 +260,7 @@
     text-underline-offset: 0.25em;
   }
 
-  @media (width >= 48rem) {
+  @media (min-width: 48rem) {
     .site-header {
       flex-direction: row;
       justify-content: space-between;
@@ -393,7 +393,7 @@
     object-fit: cover;
   }
 
-  @media (width >= 40rem) {
+  @media (min-width: 40rem) {
     .photo__image {
       aspect-ratio: 16 / 9;
     }
@@ -468,7 +468,7 @@
   }
 
   .faq__item[open] > :not(summary) {
-    animation: reveal var(--dur-base) var(--ease-out);
+    animation: reveal var(--dur-base, 200ms) var(--ease-out);
   }
 
   @keyframes reveal {
@@ -508,8 +508,8 @@
     background-color: var(--field-bg);
     border: 1px solid var(--field-border);
     border-radius: var(--radius-m);
-    transition: border-color var(--dur-fast) var(--ease-out),
-      background-color var(--dur-fast) var(--ease-out);
+    transition: border-color var(--dur-fast, 120ms) var(--ease-out),
+      background-color var(--dur-fast, 120ms) var(--ease-out);
   }
 
   @media (hover: hover) {
@@ -574,7 +574,7 @@
     background-color: var(--color-accent);
     clip-path: polygon(14% 44%, 0 65%, 50% 100%, 100% 16%, 80% 0%, 43% 62%);
     scale: 0;
-    transition: scale var(--dur-fast) var(--ease-out);
+    transition: scale var(--dur-fast, 120ms) var(--ease-out);
   }
 
   .form__control--radio::before {
@@ -599,7 +599,7 @@
     background-color: var(--field-border);
     scale: 1;
     translate: 0;
-    transition: translate var(--dur-base) var(--ease-out);
+    transition: translate var(--dur-base, 200ms) var(--ease-out);
   }
 
   .form__control--switch:checked {
@@ -639,8 +639,8 @@
     border: 2px solid var(--color-accent);
     border-radius: var(--radius-m);
     cursor: pointer;
-    transition: color var(--dur-fast) var(--ease-out),
-      background-color var(--dur-fast) var(--ease-out);
+    transition: color var(--dur-fast, 120ms) var(--ease-out),
+      background-color var(--dur-fast, 120ms) var(--ease-out);
   }
 
   .button--ghost {
@@ -710,12 +710,12 @@
   .page a:not([class]),
   .link {
     color: var(--color-accent);
-    transition: color var(--dur-fast) var(--ease-out);
+    transition: color var(--dur-fast, 120ms) var(--ease-out);
   }
 
   .menu__link {
-    transition: color var(--dur-fast) var(--ease-out),
-      background-color var(--dur-fast) var(--ease-out);
+    transition: color var(--dur-fast, 120ms) var(--ease-out),
+      background-color var(--dur-fast, 120ms) var(--ease-out);
   }
 
   @media (hover: hover) {
