@@ -3,85 +3,57 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Кофейня «Капибара» — главная</title>
-  <meta name="description" content="Кофейня «Капибара»: свежая обжарка, выпечка и уютный зал.">
+  <title>Кофейня «Капибара» — о нас</title>
+  <meta name="description" content="Уютная кофейня с лучшим кофе в городе: бронирование столиков и свежая выпечка.">
+  <meta name="theme-color" content="#1a40e7">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <a class="skip-link" href="#main">К основному содержанию</a>
-  <header class="site-header" id="top">
-    <div class="site-header__inner">
-      <a class="site-header__brand" href="index.html">Кофейня «Капибара»</a>
-      <nav class="nav" aria-label="Основная навигация">
-        <ul class="nav__list">
-          <li><a class="nav__link" href="index.html" aria-current="page">Главная</a></li>
-          <li><a class="nav__link" href="menu.html">Меню</a></li>
-          <li><a class="nav__link" href="contact.html">Контакты</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
-  <main class="page" id="main">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero__text">
-        <h1 id="hero-title">Кофе, который хочется растянуть на весь вечер</h1>
-        <p class="hero__lead">Обжариваем зерно каждую неделю, печём круассаны с утра и не торопим гостей.</p>
-        <div class="button-group">
-          <a class="button" href="menu.html">Смотреть меню</a>
-          <a class="button button--ghost" href="contact.html">Забронировать столик</a>
-        </div>
-      </div>
-      <img class="hero__image" src="img/hero.svg" width="800" height="600" alt="Чашка кофе на деревянном столе">
-    </section>
-
-    <section class="section" aria-labelledby="about-title">
-      <h2 id="about-title">Чем мы известны</h2>
-      <ul class="cards">
-        <li class="card">
-          <div class="card__inner">
-            <span class="card__badge">Хит</span>
-            <img class="card__icon" src="img/cup.svg" width="64" height="64" alt="">
-            <h3 class="card__title">Фильтр-кофе</h3>
-            <p>Три способа заваривания и сорта этого месяца на выбор.</p>
-            <p class="card__price">от 220 ₽</p>
-          </div>
-        </li>
-        <li class="card">
-          <div class="card__inner">
-            <img class="card__icon" src="img/bean.svg" width="64" height="64" alt="">
-            <h3 class="card__title">Зерно с собой</h3>
-            <p>Свежая обжарка в пакетах по 250 и 1000 граммов.</p>
-            <p class="card__price">от 590 ₽</p>
-          </div>
-        </li>
-        <li class="card">
-          <div class="card__inner">
-            <img class="card__icon" src="img/croissant.svg" width="64" height="64" alt="">
-            <h3 class="card__title">Выпечка</h3>
-            <p>Круассаны и булочки каждое утро, пока не закончатся.</p>
-            <p class="card__price">от 150 ₽</p>
-          </div>
-        </li>
+<body class="layout">
+  <header class="site-header layout__header" id="top">
+    <a class="skip-link" href="#main-content">Перейти к основному содержанию</a>
+    <p class="site-header__title">Кофейня «Капибара»</p>
+    <nav class="menu" aria-label="Основная навигация">
+      <ul class="menu__list">
+          <li class="menu__item"><a class="menu__link menu__link--current" href="index.html" aria-current="page">О кофейне</a></li>
+          <li class="menu__item"><a class="menu__link" href="menu.html">Меню и вопросы</a></li>
+          <li class="menu__item"><a class="menu__link" href="contact.html">Бронирование</a></li>
       </ul>
+    </nav>
+  </header>
+  <main class="page layout__main" id="main-content">
+    <section class="section" aria-labelledby="about-title">
+      <h1 id="about-title">Добро пожаловать в мою кофейню!</h1>
+      <p class="lead">Мы предлагаем <em>лучший</em> кофе в городе.</p>
+      <p><strong>Обратите внимание, что столики нужно бронировать заранее.</strong></p>
+      <figure class="figure">
+        <img class="figure__image" src="img/latte.svg" alt="Латте с рисунком на пенке" width="400" height="400">
+        <figcaption class="figure__caption">Наш кофе</figcaption>
+      </figure>
+      <aside class="sidenote">Совет: столики лучше бронировать заранее.</aside>
+      <p class="note">Чтобы забронировать столик, выполните следующие шаги:</p>
+      <ol class="steps">
+        <li class="steps__item">Выберите удобную дату и время.</li>
+        <li class="steps__item">Позвоните нам по номеру телефона.</li>
+        <li class="steps__item">Дождитесь подтверждения от администратора.</li>
+      </ol>
+      <blockquote class="quote">
+        <p>Это невероятное место, где можно отдохнуть и выпить идеальный капучино.</p>
+      </blockquote>
+      <p>Дима, наш постоянный гость.</p>
     </section>
 
-    <section class="band" aria-labelledby="hours-title">
-      <div class="band__inner">
-        <h2 id="hours-title">Часы работы</h2>
-        <dl class="hours">
-          <dt class="hours__term">Пн–Пт</dt>
-          <dd>08:00–21:00</dd>
-          <dt class="hours__term">Сб–Вс</dt>
-          <dd>09:00–23:00</dd>
-        </dl>
-      </div>
+    <section class="section" aria-labelledby="terms-title">
+      <h2 id="terms-title">Термины и источники</h2>
+      <p>В нашей кофейне мы часто используем слово <span lang="en">Specialty coffee</span>, что означает кофе высшего качества.</p>
+      <p>Настоящий <span translate="no">Espresso</span> готовится под высоким давлением.</p>
+      <p>Мы гордимся тем, что являемся частью ассоциации <abbr title="Hotel, Restaurant, Cafe">HORECA</abbr>.</p>
+      <p>Наша кофейня открылась <time datetime="2023-10-01">1 октября 2023 года</time>.</p>
+      <p>Подробнее о сортах кофе можно прочитать в <a href="https://en.wikipedia.org/wiki/Coffee" hreflang="en">статье на английском языке</a>.</p>
     </section>
   </main>
-  <footer class="site-footer">
-    <div class="site-footer__inner">
-      <p>© 2026 Кофейня «Капибара». Учебный сайт.</p>
-      <p><a href="mailto:hello@example.com">hello@example.com</a></p>
-    </div>
+  <footer class="site-footer layout__footer">
+    <p><a class="site-footer__link" href="mailto:capybara@example.ru">capybara@example.ru</a></p>
+    <p>© 2026 Кофейня «Капибара»</p>
   </footer>
   <a class="to-top" href="#top">Наверх</a>
 </body>
