@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Контакты — кофейня «Капибара»</title>
+  <meta name="description" content="Забронируйте столик в кофейне «Капибара».">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">К основному содержанию</a>
+  <header class="site-header" id="top">
+    <div class="site-header__inner">
+      <a class="site-header__brand" href="index.html">Кофейня «Капибара»</a>
+      <nav class="nav" aria-label="Основная навигация">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Главная</a></li>
+          <li><a class="nav__link" href="menu.html">Меню</a></li>
+          <li><a class="nav__link" href="contact.html" aria-current="page">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="page" id="main">
+    <section class="section" aria-labelledby="contact-title">
+      <h1 id="contact-title">Забронировать столик</h1>
+      <p>Заполните форму, и мы подтвердим бронь по телефону в течение часа.</p>
+      <form class="form" action="#" method="get">
+        <div class="form__row form__row--field">
+          <label class="form__label" for="name">Имя</label>
+          <input class="form__input" id="name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="form__row form__row--field">
+          <label class="form__label" for="email">Электронная почта</label>
+          <input class="form__input" id="email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="form__row form__row--field">
+          <label class="form__label" for="phone">Телефон</label>
+          <input class="form__input" id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 9991234567" pattern="\+7 [0-9]{10}" aria-describedby="phone-hint" required>
+          <p class="form__hint" id="phone-hint">Формат: +7 и десять цифр через пробел.</p>
+        </div>
+        <div class="form__row form__row--field">
+          <label class="form__label" for="date">Дата визита</label>
+          <input class="form__input" id="date" name="date" type="date" required>
+        </div>
+        <div class="form__row form__row--field">
+          <label class="form__label" for="guests">Количество гостей</label>
+          <select class="form__input" id="guests" name="guests">
+            <option>1–2</option>
+            <option>3–4</option>
+            <option>5–8</option>
+          </select>
+        </div>
+        <div class="form__row form__row--field">
+          <label class="form__label" for="note">Пожелания</label>
+          <textarea class="form__input" id="note" name="note" rows="4"></textarea>
+        </div>
+        <label class="form__check">
+          <input class="form__control" type="checkbox" name="consent" required>
+          <span>Согласен на обработку данных</span>
+        </label>
+        <label class="form__check">
+          <input class="form__control form__control--switch" type="checkbox" role="switch" name="sms" checked>
+          <span>Напомнить по SMS</span>
+        </label>
+        <div class="button-group">
+          <button class="button" type="submit">Отправить</button>
+          <button class="button button--ghost" type="reset" aria-disabled="true">Очистить</button>
+        </div>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p>© 2026 Кофейня «Капибара». Учебный сайт.</p>
+      <p><a href="mailto:hello@example.com">hello@example.com</a></p>
+    </div>
+  </footer>
+  <a class="to-top" href="#top">Наверх</a>
+</body>
+</html>
